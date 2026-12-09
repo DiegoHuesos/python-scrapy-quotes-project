@@ -2,6 +2,14 @@
 
 A Python coursework project that crawls [Quotes to Scrape](https://quotes.toscrape.com/), follows the site's pagination, and exports quote text and popular tags to JSON.
 
+## What is a spider?
+
+A **spider** is a Python class that tells Scrapy where to start, which links to follow, and which data to extract. In this project, the [quotes spider](quotes_scraper/quotes_scraper/spiders/quotes.py) selects quote text and popular tags and tells Scrapy to follow the next-page link.
+
+**Scrapy** is the Python web crawling framework. It schedules and downloads pages, passes the responses to the spider, and writes the returned data to JSON.
+
+The companion [Python news scraper](https://github.com/DiegoHuesos/python-news-scraper-project) fetches articles with Requests and extracts fields with lxml and XPath. Its Python script coordinates the requests and writes one UTF-8 text file per article.
+
 ## Run on Windows
 
 Use Python 3.13 and PowerShell. From the repository root:
